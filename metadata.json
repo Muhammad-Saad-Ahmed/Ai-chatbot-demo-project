@@ -1,0 +1,6 @@
+{
+  "name": "AI Chatbot",
+  "description": "A full-stack, secure AI Chatbot powered by Gemini 3.5 Flash, with customizable system instructions, conversation history, suggestions, and full markdown rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
